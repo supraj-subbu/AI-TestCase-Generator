@@ -1,0 +1,28 @@
+# Maven
+target/
+
+# Eclipse
+.settings/
+.classpath
+.project
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Generated files
+Generated_TestCases.xlsx
+GeneratedScripts/
+
+# Config
+config.properties
+
+# OS
+.DS_Store
+Thumbs.db

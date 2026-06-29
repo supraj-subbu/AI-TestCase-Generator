@@ -1,0 +1,7 @@
+jira.url=https://your-domain.atlassian.net
+jira.email=your-email@example.com
+jira.token=your-jira-token
+
+ai.provider=gemini
+
+gemini.api.key=YOUR_GEMINI_API_KEY
